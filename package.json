@@ -1,7 +1,7 @@
-{
+﻿{
   "name": "opencode-model-memory",
   "version": "1.0.0",
-  "description": "OpenCode TUI plugin — automatically remembers the last selected model per agent/mode across sessions",
+  "description": "OpenCode TUI plugin 鈥?automatically remembers the last selected model per agent/mode across sessions",
   "keywords": [
     "opencode",
     "plugin",
@@ -23,11 +23,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_GITHUB_USERNAME/opencode-model-memory.git"
+    "url": "git+https://github.com/f5-I/opencode-model-memory.git"
   },
-  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/opencode-model-memory#readme",
+  "homepage": "https://github.com/f5-I/opencode-model-memory#readme",
   "bugs": {
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/opencode-model-memory/issues"
+    "url": "https://github.com/f5-I/opencode-model-memory/issues"
   },
   "scripts": {
     "build": "tsc",
@@ -52,3 +52,4 @@
     "access": "public"
   }
 }
+

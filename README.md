@@ -54,14 +54,14 @@ npm install -g opencode-model-memory
 
 ```json
 {
-  "plugin": ["github:YOUR_GITHUB_USERNAME/opencode-model-memory"]
+  "plugin": ["github:f5-I/opencode-model-memory"]
 }
 ```
 
 ### 方式三：本地开发
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/opencode-model-memory.git
+git clone https://github.com/f5-I/opencode-model-memory.git
 cd opencode-model-memory
 npm install
 npm run build
