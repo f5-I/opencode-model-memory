@@ -1,0 +1,54 @@
+{
+  "name": "opencode-model-memory",
+  "version": "1.0.0",
+  "description": "OpenCode TUI plugin — automatically remembers the last selected model per agent/mode across sessions",
+  "keywords": [
+    "opencode",
+    "plugin",
+    "tui",
+    "model",
+    "persist",
+    "memory",
+    "agent"
+  ],
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_GITHUB_USERNAME/opencode-model-memory.git"
+  },
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/opencode-model-memory#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/opencode-model-memory/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepublishOnly": "npm run build",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.14.35",
+    "@opencode-ai/sdk": "^1.14.35",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "^1.14.0",
+    "@opencode-ai/sdk": "^1.14.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
